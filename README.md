@@ -100,8 +100,8 @@ To run AmazeCC locally:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/SugeethJSA/AmazeCC-Dashboard.git
-   cd AmazeCC-Dashboard
+   git clone https://github.com/SugeethJSA/AmazeCC.git
+   cd AmazeCC
    ```
 2. **Install dependencies:**
    *(If a package manager like pnpm is used)*
